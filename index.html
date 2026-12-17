@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="vi" class="dark scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nguyễn Triệu Văn — Software Engineer (Mobile, Fullstack & Applied AI)</title>
+    <meta
+      name="description"
+      content="Portfolio của Nguyễn Triệu Văn — Sinh viên năm cuối Kỹ thuật phần mềm (IUH). Xây dựng ứng dụng Mobile (Flutter, React Native, Kotlin Native Bridge), Fullstack (Spring Boot, Microservices, ReactJS) & Applied AI/LLM (Gemini, Ollama, RAG, Vector Search)."
+    />
+    <meta
+      name="keywords"
+      content="Nguyễn Triệu Văn, Software Engineer, Mobile Developer, Fullstack Developer, Applied AI, Flutter, React Native, Spring Boot, Kotlin, Portfolio"
+    />
+    <meta name="author" content="Nguyễn Triệu Văn" />
+
+    <!-- Open Graph / Social Sharing -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Nguyễn Triệu Văn — Software Engineer Portfolio" />
+    <meta
+      property="og:description"
+      content="Mobile, Fullstack & Applied AI Developer — Từ UI/UX (Figma) đến Microservices (Spring Boot 4) và AI/LLM Pipeline."
+    />
+    <meta property="og:image" content="/images/watch_store.png" />
+    <meta property="og:locale" content="vi_VN" />
+    <meta property="og:locale:alternate" content="en_US" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Nguyễn Triệu Văn — Software Engineer Portfolio" />
+    <meta
+      name="twitter:description"
+      content="Mobile (Flutter, React Native, Kotlin), Fullstack (Spring Boot, React, TypeScript) & Applied AI/LLM Portfolio."
+    />
+    <meta name="twitter:image" content="/images/watch_store.png" />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <!-- Fonts: Plus Jakarta Sans & JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Prevent theme flash -->
+    <script>
+      (function () {
+        try {
+          var stored = localStorage.getItem('portfolio-theme');
+          var theme = stored || 'dark';
+          if (theme === 'dark') {
+            document.documentElement.classList.add('dark');
+          } else {
+            document.documentElement.classList.remove('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-slate-50 text-slate-900 dark:bg-obsidian dark:text-slate-100 antialiased selection:bg-indigo-500/30 selection:text-indigo-200">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
